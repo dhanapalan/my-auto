@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-12T15:36:15 IST" name="Selenium Test Suite" finished-at="2026-03-12T15:36:27 IST" duration-ms="11639">
+    <groups>
+    </groups>
+    <test started-at="2026-03-12T15:36:15 IST" name="Smoke Tests" finished-at="2026-03-12T15:36:27 IST" duration-ms="11639">
+      <class name="com.automation.tests.SeleniumHomePageTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automation.tests.SeleniumHomePageTest@56620197]" started-at="2026-03-12T15:36:15 IST" name="setUp" finished-at="2026-03-12T15:36:20 IST" duration-ms="4703" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLogoIsDisplayed()[pri:0, instance:com.automation.tests.SeleniumHomePageTest@56620197]" started-at="2026-03-12T15:36:20 IST" name="testLogoIsDisplayed" finished-at="2026-03-12T15:36:21 IST" duration-ms="1416" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogoIsDisplayed -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.SeleniumHomePageTest@56620197]" started-at="2026-03-12T15:36:21 IST" name="tearDown" finished-at="2026-03-12T15:36:22 IST" duration-ms="886" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automation.tests.SeleniumHomePageTest@56620197]" started-at="2026-03-12T15:36:22 IST" name="setUp" finished-at="2026-03-12T15:36:25 IST" duration-ms="2746" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testPageTitle()[pri:0, instance:com.automation.tests.SeleniumHomePageTest@56620197]" started-at="2026-03-12T15:36:25 IST" name="testPageTitle" finished-at="2026-03-12T15:36:26 IST" duration-ms="1413" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPageTitle -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.SeleniumHomePageTest@56620197]" started-at="2026-03-12T15:36:26 IST" name="tearDown" finished-at="2026-03-12T15:36:27 IST" duration-ms="330" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.automation.tests.SeleniumHomePageTest -->
+    </test> <!-- Smoke Tests -->
+  </suite> <!-- Selenium Test Suite -->
+</testng-results>
